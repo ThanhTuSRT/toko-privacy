@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư — Toko</title>
+<style>
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.65;color:#1c1c1c}
+h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:1.8rem}
+code{background:#f2f2f2;padding:1px 4px;border-radius:3px}
+small{color:#666}
+</style>
+</head>
+<body>
+<h1>Chính sách quyền riêng tư — Toko</h1>
+<p><small>Cập nhật: 28/11/2026</small></p>
+
+<p>Toko là một trợ lý cá nhân chạy cục bộ trên máy tính của chủ sở hữu (sau đây gọi là “người dùng”).
+Trang này giải thích Toko truy cập dữ liệu Google nào, dùng để làm gì và dữ liệu được lưu ở đâu.</p>
+
+<h2>1. Dữ liệu Toko truy cập</h2>
+<p>Khi người dùng tự nguyện đăng nhập một tài khoản Google, Toko chỉ truy cập các dịch vụ mà người dùng đã bật:</p>
+<ul>
+  <li><strong>Gmail</strong> (<code>gmail.modify</code>): tìm, đọc, soạn nháp, gắn nhãn và lưu trữ thư khi người dùng yêu cầu.</li>
+  <li><strong>Google Calendar</strong> (<code>calendar</code>): xem, tạo, sửa, xoá sự kiện khi người dùng yêu cầu.</li>
+  <li><strong>Google Drive, Docs, Sheets</strong> (<code>drive</code>): tìm, đọc, tải lên và sắp xếp tệp khi người dùng yêu cầu.</li>
+  <li><strong>Danh bạ</strong>: tra email của một người theo tên, khi người dùng yêu cầu.</li>
+</ul>
+
+<h2>2. Mục đích sử dụng</h2>
+<p>Dữ liệu chỉ được dùng để thực hiện đúng việc người dùng yêu cầu trong cuộc trò chuyện với Toko.
+Toko không dùng dữ liệu cho quảng cáo, không bán, không chia sẻ cho bên thứ ba.</p>
+
+<h2>3. Nơi lưu dữ liệu</h2>
+<p>Thông tin đăng nhập (OAuth token) do Orca lưu trên chính máy tính của người dùng và không được gửi lên máy chủ của Toko —
+Toko không có máy chủ. Nội dung thư, sự kiện hay tệp chỉ được đọc tại thời điểm thực hiện yêu cầu và chỉ được lưu lại
+nếu người dùng yêu cầu ghi ra tệp hoặc ghi chú.</p>
+
+<h2>4. Chia sẻ với AI provider</h2>
+<p>Khi người dùng yêu cầu một việc cần suy luận, phần nội dung liên quan có thể được gửi tới nhà cung cấp mô hình AI
+mà người dùng đã cấu hình trong Orca để xử lý yêu cầu đó. Việc này chỉ xảy ra khi người dùng chủ động yêu cầu.</p>
+
+<h2>5. Lưu trữ và xoá</h2>
+<p>Token được giữ cho tới khi người dùng ngắt kết nối. Người dùng có thể thu hồi quyền bất cứ lúc nào tại
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>,
+hoặc bằng lệnh <code>orca google disconnect</code> trên máy của mình.</p>
+
+<h2>6. Quyền của người dùng</h2>
+<p>Người dùng có thể xem, thu hồi hoặc xoá quyền truy cập bất cứ lúc nào trong phần cài đặt tài khoản Google.
+Sau khi thu hồi, Toko không còn truy cập được dữ liệu đó.</p>
+
+<h2>7. Liên hệ</h2>
+<p>Email: <a href="mailto:tu.thanh.ntt@gmail.com">tu.thanh.ntt@gmail.com</a></p>
+
+<h2>English summary</h2>
+<p>Toko is a personal assistant that runs locally on its owner's computer. With the owner's consent it reads Gmail,
+Google Calendar and Google Drive/Docs/Sheets only to perform the tasks the owner asks for. Credentials are stored
+locally by Orca and never sent to a Toko server (there is none). Data is never sold or shared with third parties.
+Access can be revoked at any time at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+Contact: tu.thanh.ntt@gmail.com.</p>
+</body>
+</html>
